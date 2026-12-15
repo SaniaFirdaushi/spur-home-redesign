@@ -1,0 +1,76 @@
+/*
+  Design tokens.
+  Colour values are copied from Spur's live app (use.spurnow.com, :root CSS variables),
+  so the redesign sits inside the existing product instead of next to it.
+  Names on the right match the Figma variables (Spur / Color collection).
+*/
+:root {
+  /* Surfaces */
+  --background: oklch(95.5% 0.004 264);          /* bg/canvas */
+  --card: oklch(100% 0 0);                       /* bg/surface */
+  --subtle: oklch(97.4% 0.003 264);              /* bg/subtle */
+  --sidebar: oklch(96.8% 0.005 264);             /* bg/sidebar */
+  --muted: oklch(92% 0.006 264);                 /* bg/muted */
+  --nav-active: oklch(91.5% 0.03 264);           /* bg/nav-active */
+  --notice: oklch(92.6% 0.018 264);              /* bg/notice */
+
+  /* Text */
+  --foreground: oklch(16% 0.012 264);            /* text/primary */
+  --muted-foreground: oklch(50% 0.012 264);      /* text/secondary */
+  --faint-foreground: oklch(64% 0.01 264);       /* text/tertiary */
+
+  /* Lines */
+  --border: oklch(88.8% 0.006 264);              /* border/default */
+  --border-subtle: oklch(93% 0.004 264);         /* border/subtle */
+  --border-strong: oklch(78% 0.008 264);         /* border/strong */
+
+  /* Brand */
+  --primary: oklch(48.8% 0.243 264.376);         /* brand/primary */
+  --primary-hover: oklch(44% 0.24 264.376);
+  --primary-foreground: oklch(97% 0.014 254.604);
+  --primary-soft: oklch(96% 0.02 264);           /* brand/soft */
+  --ring: oklch(62% 0.19 264);
+
+  /* Status */
+  --success: oklch(52.7% 0.154 150.069);
+  --success-text: oklch(45% 0.14 150);
+  --success-soft: oklch(96.5% 0.03 150);
+  --destructive: oklch(57.7% 0.245 27.325);
+  --destructive-soft: oklch(96.5% 0.03 27);
+
+  /* Channels */
+  --brand-whatsapp: oklch(76% 0.2 150);
+  --brand-instagram: oklch(62% 0.21 5);
+  --brand-facebook: oklch(55% 0.25 262);
+  --brand-livechat: oklch(52% 0.18 285);
+
+  /* Chat bubbles (also from Spur's CSS) */
+  --bubble-wa: #ddfbd5;
+  --bubble-wa-border: #c6ebbc;
+  --bubble-ig: oklch(93% 0.045 350);
+  --bubble-ig-border: oklch(85% 0.07 350);
+  --thread: oklch(95.5% 0.012 80);
+
+  /* Space (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Radius */
+  --radius: 0.45rem;          /* Spur's base radius */
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 999px;
+
+  /* Type */
+  --font-sans: "Geist Variable", "Geist", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-pop: 0 1px 2px oklch(16% 0.012 264 / 0.06), 0 12px 32px oklch(16% 0.012 264 / 0.12);
+}
